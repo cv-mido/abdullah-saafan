@@ -167,6 +167,16 @@ html[data-theme="night"] .i-moon{display:none}
   *{transition:none !important; animation:none !important}
   .link:hover{transform:none}
 }
+
+body{flex-direction:column}
+.credit{position:relative;z-index:1;margin:16px 0 4px;text-align:center;font-size:.78rem;line-height:1.5;color:var(--muted);letter-spacing:.01em}
+.credit a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px;transition:color .3s ease,border-color .3s ease}
+.credit a:hover,.credit a:focus-visible{color:var(--accent);border-bottom-color:currentColor}
+.credit strong{font-weight:600;color:var(--text)}
+.credit .ar{display:none}
+html[data-lang="ar"] .credit .en{display:none}
+html[data-lang="ar"] .credit .ar{display:inline}
+html[data-lang="ar"] .credit{font-family:'Cairo','Segoe UI',Tahoma,sans-serif;font-size:.82rem}
 </style>
 </head>
 <body>
@@ -255,5 +265,11 @@ html[data-theme="night"] .i-moon{display:none}
   render();
 })();
 </script>
+<footer class="credit">
+  <a href="https://mohamedadelabdoo.github.io/" target="_blank" rel="noopener">
+    <span class="en">Designed by <strong>Mohamed Adel Abdo</strong></span>
+    <span class="ar">تصميم <strong>أ/محمد عادل عبده</strong></span>
+  </a>
+</footer>
 </body>
-</html>
+  </html>
